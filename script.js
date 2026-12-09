@@ -1512,4 +1512,5 @@ async function addWeatherToMarker(marker, lat, lon) {
   const weatherInfo = await getWeather(lat, lon);
   marker.bindPopup(weatherInfo);
 }
+const kitanglad = L.marker([8.1358, 124.8793]).addTo(map);
 
